@@ -1,0 +1,51 @@
+HELP.md
+.gradle
+.kotlin
+!gradle/wrapper/gradle-wrapper.jar
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+/logs/access.log
+
+### Others ###
+.DS_Store
+/libs/javax.persistence.jar
+/libs/javax.annotation.jar
+/libs/javax.ejb.jar
+/libs/javax.jms.jar
+/libs/javax.servlet.jsp.jar
+/libs/javax.servlet.jar
+/libs/javax.resource.jar
+/libs/javax.servlet.jsp.jstl.jar
+/libs/javax.transaction.jar
+
+# Logs
+logs/
+
+# Bin
+bin/
